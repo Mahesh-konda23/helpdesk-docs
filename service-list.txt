@@ -1,0 +1,5 @@
+i27helpdesk-ui
+gateway -services
+auth-services
+comment-services
+ticket=services
